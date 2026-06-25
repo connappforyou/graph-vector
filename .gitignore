@@ -1,0 +1,22 @@
+# Python bytecode (automatically generated)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments (in case you add one later)
+.venv/
+venv/
+env/
+ENV/
+
+# Configuration and secrets (CRITICAL for your API/DB keys)
+# config.py
+# .env
+
+# Local data / dummy test files
+sample.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
